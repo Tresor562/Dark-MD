@@ -33,3 +33,5 @@ Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hon
 
 Public project reference: [Dark MD on GitHub](https://github.com/Tresor562/Dark-MD).
 Developer profile: [HONTYX / HONTONNOU Trésor](https://github.com/Tresor562). Organization reference: [HONTAVYR](https://hontavyr.vercel.app/).
+
+**Official project reference / Présentation officielle :** [HONTAVYR — dark-md](https://hontavyr.vercel.app/ecosystem/dark-md).
