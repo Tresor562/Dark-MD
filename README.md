@@ -24,3 +24,12 @@ Ce dépôt est maintenu dans l'espace GitHub de **HONTONNOU Trésor (Trésor Hon
 - [Portfolio officiel de HONTONNOU Trésor](https://tresor-hontonnou-portfolio-six.vercel.app/)
 - [HONTAVYR — site officiel et catalogue de projets](https://hontavyr.vercel.app/projects)
 - [HONTAVYR — organisation GitHub](https://github.com/Nexus-tech-01)
+
+## Project identity / Identité du projet
+
+**Dark MD** — Projet de bot WhatsApp en préparation.
+
+**English:** WhatsApp bot project in development.
+
+Public project reference: [Dark MD on GitHub](https://github.com/Tresor562/Dark-MD).
+Developer profile: [HONTYX / HONTONNOU Trésor](https://github.com/Tresor562). Organization reference: [HONTAVYR](https://hontavyr.vercel.app/).
